@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashen Sigils — a roguelike deckbuilder</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">ASHEN&nbsp;SIGILS</div>
+    <div id="run-stats" class="run-stats"></div>
+    <div class="top-actions">
+      <button id="deck-btn" class="ghost-btn" type="button">Deck</button>
+      <button id="sound-btn" class="ghost-btn" type="button">Sound: on</button>
+      <button id="restart-btn" class="ghost-btn" type="button">New run</button>
+    </div>
+  </header>
+  <main id="stage"></main>
+  <footer id="hintbar">Click a card, then click an enemy. Keys 1–9 play cards, Space ends the turn, M shows the map.</footer>
+</div>
+<div id="deck-overlay" class="overlay hidden"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
